@@ -1,2 +1,2 @@
-![логотип NullChrome][NullChrome.png]
+![логотип NullChrome](NullChrome.png)
 ## NullChrome
