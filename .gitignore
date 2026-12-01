@@ -1,0 +1,35 @@
+erData/
+
+# Бінарники рушія Chromium та скомпільовані файли
+*.exe
+*.dll
+*.pak
+*.bin
+*.dat
+*.icu
+*.so
+
+# Проміжні артефакти компіляції C++ / ресурсів
+*.res
+*.obj
+*.o
+
+# Локальні папки та директорії рушія (якщо лежать поруч із кодом)
+locales/
+MEIPreload/
+PrivacySandboxAttestationsPreloaded/
+WidevineCdm/
+release/
+build/
+dist/
+
+# Системне сміття Windows та тимчасові файли
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+
+IwaKeyDistribution/
+*.manifest
+First Run
+vk_swiftshader_icd.json
